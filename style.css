@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  }
+  
+  h2 {
+    margin-top: 0;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  /* BUTTON */
+  .btn {
+    background: #0d6efd;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .btn-warning {
+    background: #ffc107;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+  
+  .btn-danger {
+    background: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+  
+  /* TABLE */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  th {
+    background: #0d6efd;
+    color: white;
+    padding: 14px;
+    text-align: center;
+  }
+  
+  td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+  }
+  
+  tr:hover {
+    background: #f8f9fa;
+  }
+  
+  /* FORM */
+  form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  /* BADGE */
+  .badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+    display: inline-block;
+  }
+  
+  .ukuran {
+    background: #198754;
+  }
+  
+  .kategori {
+    background: #6f42c1;
+  }
+
+  /* Kolom aksi */
+  td.aksi {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  /* Biar kolom aksi tidak terlalu lebar */
+  th:last-child,
+  td:last-child {
+    width: 160px;
+  }
+
+  td {
+    text-align: center;
+    vertical-align: middle;
+  }
+  .header {
+    margin-bottom: 20px;
+  }
+  
+  .search-box {
+    margin: 15px 0 20px;
+  }
+  
+  .search-box form {
+    display: flex;
+    gap: 10px;
+  }
+  
+  td.aksi {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  .shop-header {
+    margin-bottom: 30px;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .brand img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+  }
+  
+  
+  
